@@ -1,6 +1,6 @@
 ## Hi there, I'm Alexander Soares 👋
 
-💻 **Senior Software Engineer / DevOps** based in Gdańsk, Poland 🇵🇱 — originally from Fortaleza, Brazil 🇧🇷
+💻 **Senior Software Engineer / DevOps** based in Gdańsk, Poland 🇵🇱 
 
 I have 10+ years of experience building and operating software across backend APIs, cloud infrastructure, consumer mobile apps, and production systems. I care about keeping systems reliable and making engineering workflows clearer and more repeatable.
 
