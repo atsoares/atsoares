@@ -27,12 +27,8 @@ Practical AI-assisted engineering workflows and ways to turn recurring productio
 
 ## 💭 A reminder I keep close
 
-I don't need to know everything to get started. I can build, figure out why things work, learn from what doesn't, and get better at sharing what I've learned. 
-
-## 🤝 Connect
-
-💼 [LinkedIn](https://www.linkedin.com/in/alexander-soares-4ba98a115/)
+I don't need to know everything to get started. I can build, figure out why things work, learn from what doesn't, and get better at sharing what I've learned. **Take that first step today; clarity comes from action.**
 
 ---
 
-🌍 *From Fortaleza to the world, building good things, wherever I go next.*
+🌍 ***From Fortaleza to the world, building good things, wherever I go next.***
