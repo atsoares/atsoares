@@ -31,4 +31,4 @@ I don't need to know everything to get started. I can build, figure out why thin
 
 ---
 
-🌍 ***From Fortaleza to the world, building good things, wherever I go next.***
+🌍 *From Fortaleza to the world, building good things, wherever I go next.*
