@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.alexandersoares.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Alex.;Senior+software+engineer+%C2%B7+platform+%26+data.;I+got+%5Bre%5Dprogrammed+by+a+rogue+AI." alt="Hi, I'm Alex. Senior software engineer, platform & AI.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Alex.;Senior+software+engineer+%C2%B7+platform+%26+AI.;I+got+%5Bre%5Dprogrammed+by+a+rogue+AI." alt="Hi, I'm Alex. Senior software engineer, platform & AI.">
 </a>
 
 </div>
